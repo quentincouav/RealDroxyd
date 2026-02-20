@@ -1,0 +1,35 @@
+/* Discord Color Palette */
+:root {
+  --discord-dark: #202225;
+  --discord-darker: #191b1d;
+  --discord-gray: #2f3136;
+  --discord-light-gray: #36393f;
+  --discord-lighter-gray: #40444b;
+  --discord-lightest-gray: #4f545c;
+  --discord-text: #dcddde;
+  --discord-text-muted: #72767d;
+  --discord-white: #ffffff;
+  --discord-blurple: #5865f2;
+  --discord-blurple-hover: #4752c4;
+  --discord-green: #57f287;
+  --discord-red: #ed4245;
+  --discord-yellow: #fee75c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'gg sans', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: var(--discord-light-gray);
+  color: var(--discord-text);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+}
